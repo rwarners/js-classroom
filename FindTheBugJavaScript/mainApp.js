@@ -43,6 +43,30 @@ const projects = [
     name: "Superhero-Card",
     bug: "Durability en speed zijn altijd gelijk?",
   },
+  {
+    name: "Guess-The-Number",
+    bug: "Wat ik ook invul, ik heb het getal altijd in één keer goed geraden. Dat is wel erg makkelijk...",
+  },
+  {
+    name: "Dice-Roller",
+    bug: "De dobbelsteen zelf werkt goed, maar de statistiek klopt niet: als ik een 3 gooi gaat het aantal bij 4 omhoog, en bij 1 blijft altijd 0 staan.",
+  },
+  {
+    name: "Simple-Calculator",
+    bug: "Min, keer en delen werken goed, maar 3 + 4 geeft 34 in plaats van 7?",
+  },
+  {
+    name: "Temperature-Converter",
+    bug: "Typen in het Celsius vak werkt prima. Maar als ik in het Fahrenheit vak typ, komt er bij Celsius een vreemd getal te staan (dat bij elke toets verandert).",
+  },
+  {
+    name: "Multiplication-Table",
+    bug: "Ook als ik het goede antwoord invul, zegt het programma dat het fout is.",
+  },
+  {
+    name: "Click-Counter",
+    bug: "De - en Reset knop werken, maar de + knop doet helemaal niets.",
+  },
 ];
 const list = document.querySelector(".list");
 
